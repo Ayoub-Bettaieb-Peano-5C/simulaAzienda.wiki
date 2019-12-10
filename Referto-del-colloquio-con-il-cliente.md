@@ -1,0 +1,9 @@
+Riunione del 30/11/2019:
+
+   _Argomento: chiarimenti sui benefici attesi_
+
+ (Old Sport Company): _Come dovrà essere il software una volta terminato?_ <br>
+ (BBT sas): **Ci aspettiamo che sia comodo da utilizzare e che anche chi non è pratico nell'uso della tecnologia riesca a 
+  usufruire del programma senza difficoltà.** <br>
+ (Old Sport Company): _Avete un'idea di come dovrà essere la schermata iniziale?_ <br>
+ (BBT sas): **Sicuramente dovrà essere molto semplice registrarsi e accedere, **
