@@ -7,12 +7,12 @@
                 
 
 
-Benefici attesi dalla sua realizzazione
-Comodità nell’eseguire operazioni complicate come le transazioni bancarie;
-Facilità e velocità nella registrazione e nell’accesso(sign-up/log-in);
-Semplicità nella lettura delle informazioni riguardanti il proprio conto;
-Interfaccia amichevole(user-friendly) resa tale da essere accessibile da tutti;
-I dati dei conti dovranno essere consistenti, quindi dovranno essere controllati, aggiornati e verificati;
-Sicurezza sui dati di accesso che dovranno essere cifrati;
+## Benefici attesi dalla sua realizzazione
+* Comodità nell’eseguire operazioni complicate come le transazioni bancarie;
+* Facilità e velocità nella registrazione e nell’accesso(sign-up/log-in);
+* Semplicità nella lettura delle informazioni riguardanti il proprio conto;
+* Interfaccia amichevole(user-friendly) resa tale da essere accessibile da tutti;
+* I dati dei conti dovranno essere consistenti, quindi dovranno essere controllati, aggiornati e verificati;
+* Sicurezza sui dati di accesso che dovranno essere cifrati;
 
 
