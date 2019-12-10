@@ -6,4 +6,4 @@ Riunione del 30/11/2019:
  (BBT sas): **Ci aspettiamo che sia comodo da utilizzare e che anche chi non è pratico nell'uso della tecnologia riesca a 
   usufruire del programma senza difficoltà.** <br>
  (Old Sport Company): _Avete un'idea di come dovrà essere la schermata iniziale?_ <br>
- (BBT sas): **Sicuramente dovrà essere molto semplice registrarsi e accedere, **
+ (BBT sas): **Sicuramente dovrà essere molto semplice registrarsi e accedere, con una struttura che invogli l'utente a proseguire.**<br>
